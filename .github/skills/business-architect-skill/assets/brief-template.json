@@ -1,0 +1,57 @@
+{
+  "artifactName": "brief-template",
+  "version": "1.0.0",
+  "description": "Defines the structure and content guidance for AI-generated Opportunity Briefs.",
+  "content": {
+    "sections": [
+      {
+        "key": "problemStatement",
+        "displayName": "Business Opportunity",
+        "description": "Clearly state the business problem or opportunity being addressed, including who is affected and why it matters now.",
+        "required": true,
+        "format": "narrative",
+        "contentGuidance": "Write a concise statement of the business opportunity, identifying impacted users/processes and the consequence of not acting. Separate root cause from symptoms. If details are missing, state TBD rather than inferring."
+      },
+      {
+        "key": "proposedApproach",
+        "displayName": "Proposed Solution",
+        "description": "Summarize the proposed solution approach at a business level, including the core idea and how it is expected to address the opportunity.",
+        "required": true,
+        "format": "narrative",
+        "contentGuidance": "Describe the proposed solution in plain business language, focusing on what will change and how that addresses the opportunity. Include only details supported by source material. Distinguish core scope from future enhancements, and mark missing details as TBD."
+      },
+      {
+        "key": "strategicAlignmentMapping",
+        "displayName": "Strategic Alignment",
+        "description": "Explain how the opportunity aligns to organizational priorities, strategic goals, or mandated initiatives.",
+        "required": true,
+        "format": "narrative",
+        "contentGuidance": "Map the opportunity to specific organizational priorities or goals. Call out direct alignment versus inferred alignment, and note any gaps or conflicts. Do not create unsupported strategic claims; use TBD where evidence is missing."
+      },
+      {
+        "key": "valueEstimate",
+        "displayName": "Business Value",
+        "description": "Estimate the expected business value, including quantified or directional benefits, value type, and key assumptions.",
+        "required": true,
+        "format": "structured",
+        "contentGuidance": "Present expected business value as a realistic range when possible, including value type (revenue, cost avoidance, productivity, risk reduction) and major assumptions. If quantitative evidence is weak, provide directional value and clearly state confidence and TBD inputs."
+      },
+      {
+        "key": "feasibilityRisksDependencies",
+        "displayName": "Feasibility, Risks & Dependencies",
+        "description": "Summarize delivery feasibility, major risks, and key dependencies that could affect timeline, cost, or outcomes.",
+        "required": true,
+        "format": "structured",
+        "contentGuidance": "Summarize delivery feasibility, key risks, and critical dependencies that could impact execution. Highlight the biggest constraints first (people, process, technology, data, governance, timing). If mitigation plans are unknown, mark them as TBD."
+      },
+      {
+        "key": "recommendedNextStep",
+        "displayName": "Recommendation and Next Steps",
+        "description": "Provide a clear recommendation and the immediate next steps needed to validate, plan, or proceed.",
+        "required": true,
+        "format": "narrative",
+        "contentGuidance": "Provide a clear recommendation (for example: proceed, refine, or pause) and list immediate next steps with suggested owner, action, and near-term timeframe. Tie the recommendation to the strongest evidence and most significant gaps or risks. Use TBD where ownership or timing is not yet defined."
+      }
+    ]
+  }
+}
